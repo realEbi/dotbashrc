@@ -1,0 +1,15 @@
+# ~/.bashrc.local (example — copy this to ~/.bashrc.local and edit)
+#
+# This file is NOT tracked by git. It's for anything machine-specific:
+# secrets, work-only proxy settings, one-off aliases you don't want
+# leaking into the shared dotbashrc repo.
+#
+# Example (work laptop only):
+#
+# export HTTPS_PROXY="http://proxy.corp.raisin.internal:8080"
+# export NPM_CONFIG_REGISTRY="https://npm.corp.internal"
+# alias raisin-tf="terraform -chdir=$HOME/work/raisin/infra"
+#
+# Example (personal laptop only):
+#
+# export GITHUB_TOKEN="ghp_xxxxxxxxxxxx"
